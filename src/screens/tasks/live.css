@@ -1,0 +1,6 @@
+.task-dialog-layer { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: var(--space-7xl); background: color-mix(in srgb, var(--text-high-em) 35%, transparent); }
+.task-dialog { width: min(100%, 480px); display: grid; gap: var(--space-3xl); padding: var(--space-7xl); border-radius: var(--radius-7xl); background: var(--surface-s0); box-shadow: var(--elevation-e5); }
+.task-dialog h2, .task-dialog p { margin: 0; }
+.task-dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-md); }
+.task-tabs { display: flex; gap: var(--space-md); padding-block: var(--space-xl); }
+

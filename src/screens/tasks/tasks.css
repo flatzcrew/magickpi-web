@@ -1,0 +1,57 @@
+.task-stage {
+  position: relative;
+  isolation: isolate;
+  transform: translateZ(0);
+  display: flex;
+  height: 100dvh;
+  min-width: 0;
+  overflow: hidden;
+  padding: var(--space-3xl) 0 0 var(--space-3xl);
+  box-sizing: border-box;
+  background: var(--surface-s1);
+  color: var(--text-high-em);
+}
+.task-sidebar { flex: 0 0 min(17vw, 240px); padding-bottom: var(--space-3xl); }
+.task-sidebar > * { width: 100%; height: 100%; }
+.task-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  overflow: auto;
+  gap: var(--space-3xl);
+  margin-left: var(--space-3xl);
+  padding: var(--space-5xl);
+  border-radius: var(--radius-7xl) 0 0 0;
+  background: var(--surface-s0);
+}
+.task-main > * { flex-shrink: 0; }
+.task-main > header, .task-person, .task-form-footer > div:last-child {
+  display: flex; align-items: center; gap: var(--space-md); justify-content: space-between;
+}
+.task-main header { padding: 0 var(--space-xl); margin-bottom: var(--space-3xl); }
+.task-main header h1 { margin: 0; font-size: clamp(2rem, 3vw, 2.75rem); line-height: 1.2; }
+.task-main > header + * { align-self: flex-start; }
+.task-group, .task-batch, .task-events, .task-form-footer { display: flex; flex-direction: column; gap: var(--space-xl); }
+.task-group {
+  padding: var(--space-5xl); border-radius: var(--radius-7xl);
+  border: 1px solid var(--outline-low-em); background: var(--surface-s0);
+}
+.task-group > *, .task-main > [role=toolbar] { width: 100%; }
+.task-main > [role=toolbar] { position: sticky; bottom: 0; z-index: 1; }
+.task-launch { margin-top: auto; align-self: flex-end; }
+.task-feedback { flex: 1; display: grid; align-content: center; justify-items: center; gap: var(--space-xl); text-align: center; }
+.task-feedback p, .task-stage [role=dialog] p { margin: 0; }
+.task-memo { display: grid; gap: var(--space-xs); color: var(--text-med-em); }
+.task-memo textarea {
+  resize: vertical; min-height: 6rem; width: 100%; padding: var(--space-xl); box-sizing: border-box;
+  border: 1px solid var(--outline-low-em); border-radius: var(--radius-xl); background: var(--surface-s2); color: var(--text-high-em);
+}
+.task-chips { display: flex; flex-wrap: wrap; gap: var(--space-md); }
+.task-form-footer { width: 100%; }
+.task-form-footer button { flex: 1; }
+.task-events { gap: var(--space-md); padding-top: var(--space-xl); }
+.task-events > * { width: 100%; }
+.task-person > span { min-width: 0; }
+
